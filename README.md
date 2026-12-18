@@ -10,7 +10,7 @@ PHP/Laravel Backend Developer from Faisalabad, Pakistan. I build the systems bus
 
 **Recent work**
 - AI agents that answer enquiries on every channel, capture leads and hand them to the owner on WhatsApp
-- A POS and business platform with two way WooCommerce sync for a retail client in Australia
+- A POS and business platform with two way WooCommerce sync
 - Sync-Hub, an AI product manager that fetches supplier and competitor data by SKU
 - A driver app with live tracking, photo and signature proof of delivery
 - A live meetings platform with recording and phone dial in
