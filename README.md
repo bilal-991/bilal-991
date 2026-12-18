@@ -1,72 +1,31 @@
-<div align="center">
+# Hi, I'm Muhammad Bilal
 
-# Hi, I'm Muhammad Bilal 👋
+PHP/Laravel Backend Developer from Faisalabad, Pakistan. I build the systems businesses run on, and AI agents on top of them so customers never wait.
 
-### Backend Engineer · AI Automation & Agents Builder
+**What I build**
+- REST APIs, POS systems and CRMs in Laravel
+- WooCommerce sync, Stripe payments and third party integrations
+- AI chat and voice agents (n8n, Retell) for WhatsApp, Instagram, Facebook and phone calls
+- Mobile apps with Flutter, connected to real time backends
 
-[![Email](https://img.shields.io/badge/Email-bilalfiaz747%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bilalfiaz747@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=bilal-991&color=0e75b6&style=flat)](https://github.com/bilal-991)
+**Recent work**
+- AI agents that answer enquiries on every channel, capture leads and hand them to the owner on WhatsApp
+- A POS and business platform with two way WooCommerce sync for a retail client in Australia
+- Sync-Hub, an AI product manager that fetches supplier and competitor data by SKU
+- A driver app with live tracking, photo and signature proof of delivery
+- A live meetings platform with recording and phone dial in
+- ShareRoute, a carpooling and parcel platform with live chat and map routes
 
-</div>
+**My toolkit**
+- Backend: PHP, Laravel, REST APIs, MySQL, PostgreSQL, AWS S3, WebSockets
+- AI and automation: n8n, Retell voice agents, AI chat agents, Anthropic API
+- Apps and frontend: Flutter, Next.js, React, Angular, Blade, Tailwind
+- Integrations: WooCommerce, Stripe, Telegram Bot API, LiveKit, Telnyx, Google Maps, Pusher
 
----
+**Find me**
+- Website: https://bilal.composerforce.me
+- LinkedIn: https://www.linkedin.com/in/muhammad-bilal-94b351282/
+- YouTube: https://www.youtube.com/@worldhistorychroniclesofficial
+- Email: bilalfiaz747@gmail.com
 
-## 👨‍💻 About Me
-
-I'm a **Backend Engineer** focused on building scalable, production-ready systems and **AI-powered automations & agents**. I design and ship everything from REST APIs and CRMs to intelligent agent pipelines that automate real-world workflows.
-
-- 🏗️ Building **scalable backend systems** with Laravel, PHP & Node.js
-- - 🤖 Creating **AI automations & agents** using LLMs and workflow tools
-  - - 🚀 Working on **SaaS products** and digital platforms end-to-end
-    - - 🌍 Based in **Pakistan** · Open to remote collaborations worldwide
-     
-      - ---
-
-      ## 🛠️ Tech Stack
-
-      **Backend**
-
-      ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-      ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-      ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-      ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
-      **AI & Automation**
-
-      ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-      ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-      ![Make](https://img.shields.io/badge/Make-6D00CC?style=flat&logo=make&logoColor=white)
-
-      **Frontend & Mobile**
-
-      ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-      ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-      ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-
-      **Databases & DevOps**
-
-      ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-      ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-      ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-      ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-      ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-
-      ---
-
-      ## 📊 GitHub Stats
-
-      <div align="center">
-
-      ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bilal-991&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true)
-
-      ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bilal-991&layout=compact&theme=github_dark&hide_border=true&langs_count=6)
-
-      </div>
-
-      ---
-
-      ## 🤝 Let's Connect
-
-      I'm open to freelance projects, collaborations, and opportunities in **backend engineering** and **AI automation**.
-
-      📩 **bilalfiaz747@gmail.com**
+Open to freelance projects and remote roles. If your business loses customers to slow replies or manual work, that is the first thing I fix.
