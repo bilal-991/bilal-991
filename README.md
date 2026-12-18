@@ -25,7 +25,6 @@ PHP/Laravel Backend Developer from Faisalabad, Pakistan. I build the systems bus
 **Find me**
 - Website: https://bilal.composerforce.me
 - LinkedIn: https://www.linkedin.com/in/muhammad-bilal-94b351282/
-- YouTube: https://www.youtube.com/@worldhistorychroniclesofficial
 - Email: bilalfiaz747@gmail.com
 
 Open to freelance projects and remote roles. If your business loses customers to slow replies or manual work, that is the first thing I fix.
